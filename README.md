@@ -1,5 +1,8 @@
 # SurrealMl
 
+> [!WARNING]
+> SurrealML was removed in SurrealDB 4.0, and this repository is deprecated. A server on SurrealDB 3.x or earlier can still run models stored in the `.surml` format. To run your own models inside the database on SurrealDB 4.0 and later, use [extensions](https://surrealdb.com/docs/learn/extensions). If a 3.x database still holds a model, see [SurrealML is removed](https://surrealdb.com/docs/operate/upgrading/3x-to-4x#surrealml-is-removed) before you upgrade.
+
 This package is for storing machine learning models with meta data in Rust so they can be used on the SurrealDB server.
 
 ## What is SurrealML?
